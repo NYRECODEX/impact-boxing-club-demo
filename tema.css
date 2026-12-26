@@ -1,0 +1,8 @@
+:root{
+--bg:#101010;--bgr:16 16 16;--bg2:#1e1e1c;--ink:#ffffff;--mute:#bdbcb4;--line:#3b3a35;
+--p:#ffd400;--onp:#101010;--a:#ffd400;--ona:#101010;--r:0px;
+--disp:Archivo,'Arial Black',sans-serif;--body:'Archivo Narrow',Arial,sans-serif;--dw:900;--ds:normal;--dc:uppercase;--dt:-.02em;
+--h1:clamp(3rem,16.4vw,8.6rem);--h1b:clamp(1.7rem,9vw,4.7rem);--h1l:.9;--h2:clamp(2rem,5vw,3.7rem);--h1d:min(11.4vw,8.6rem);--h1bd:min(6.2vw,4.7rem);
+--pos:42% 30%;--posm:50% 30%;--foto:none;
+}
+.week,.day-tabs{--days:6}
